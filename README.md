@@ -1,5 +1,9 @@
-# Loreta's Cafe screen preview
+﻿# Loreta’s Café
 
-![Loreta preview](Preview.png)
+A browser preview of a café point-of-sale app, built with HTML, CSS and JavaScript.
 
-Open index.html locally. The browser demo uses original product artwork and a selection of menu prices from the Android source. Search, filter favorites, select drinks, open Cart and clear the sample order. The dashboard uses fictional figures. No real sign-in, inventory changes or payment processing. This is a reconstruction for visual review. Confirm permission to use the brand and artwork before publishing.
+**[Try the café demo](https://ezekel-limjoco.vercel.app/demos/loreta/index.html)**
+
+Search the menu, add drinks and check the peso total. Sales figures are fictional and no payments are processed. To run it offline, open `index.html`.
+
+![Café dashboard, menu and sample cart](Preview.png)
